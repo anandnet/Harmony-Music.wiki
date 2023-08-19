@@ -43,7 +43,7 @@
 *  Open any Piped playlist -> Click 3 dots icon -> seclect appropriate option in bottom sheet. 
 <br/>
 
-## Limitation of Piped playlist
+## ❗Limitation of Piped playlist
 * You cannot view Artists and Album of songs related to the Piped playlist (due to limited data returned from piped api for playlist songs)  
 <br/>
 
