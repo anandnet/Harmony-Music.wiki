@@ -1,4 +1,4 @@
-## Easy Method
+## Easy Method (Using Git Action)
 * Fork this respository <a href="https://github.com/anandnet/build-HM">build HM</a> 
 * Go to Actions Tab 
 * You will find following workflows
