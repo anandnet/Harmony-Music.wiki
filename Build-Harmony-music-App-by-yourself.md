@@ -10,7 +10,7 @@
 * Click "Run workflow" and let it be completed (you can also check building logs by clicking on running workflow)
 * Once completed open workflow logs and find required app bin in Artifacts section.
 
-<b>(Note: For android if you have already installed app with same version that may causes conflict in package while installing. so, app will not be installed/updated in that case)</b>
+<b>(Note: For android if you have already installed that may causes conflict in package while installing due to signing key mismatch(automatically it will be signed using debug singing key). so, app will not be updated in that case)</b>
 
 
 ## Manual Method
